@@ -1,0 +1,339 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name":"Noah Silva",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "image": "https://randomuser.me/api/portraits/men/40.jpg"
+    },
+    {
+      "id": 2,
+      "name":"Densly",
+      "email": "densly@gmail.com",
+      "password": "123456789",
+      "role": "employee",
+      "image": "https://randomuser.me/api/portraits/women/21.jpg"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Anu Thomas",
+      "email": "anu@gmail.com",
+      "position": "HR",
+      "department": "HR",
+      "phone": "9000000001",
+      "image": "https://randomuser.me/api/portraits/women/31.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Kumar",
+      "email": "rahul@gmail.com",
+      "position": "Developer",
+      "department": "IT",
+      "phone": "9000000002",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Sneha Nair",
+      "email": "sneha@gmail.com",
+      "position": "Designer",
+      "department": "UI/UX",
+      "phone": "9000000003",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Arjun Menon",
+      "email": "arjun@gmail.com",
+      "position": "Manager",
+      "department": "Operations",
+      "phone": "9000000004",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Meera Nair",
+      "email": "meera@gmail.com",
+      "position": "QA Engineer",
+      "department": "Testing",
+      "phone": "9000000005",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Vishnu Das",
+      "email": "vishnu@gmail.com",
+      "position": "Backend Dev",
+      "department": "IT",
+      "phone": "9000000006",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Priya Varghese",
+      "email": "priya@gmail.com",
+      "position": "HR Executive",
+      "department": "HR",
+      "phone": "9000000007",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Kiran Babu",
+      "email": "kiran@gmail.com",
+      "position": "Support",
+      "department": "Customer Support",
+      "phone": "9000000008",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Divya Raj",
+      "email": "divya@gmail.com",
+      "position": "Marketing",
+      "department": "Marketing",
+      "phone": "9000000009",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Ajay Kumar",
+      "email": "ajay@gmail.com",
+      "position": "Sales",
+      "department": "Sales",
+      "phone": "9000000010",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Neha Pillai",
+      "email": "neha@gmail.com",
+      "position": "Designer",
+      "department": "UI/UX",
+      "phone": "9000000011",
+      "image": "https://randomuser.me/api/portraits/women/11.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Rohit Sharma",
+      "email": "rohit@gmail.com",
+      "position": "Frontend Dev",
+      "department": "IT",
+      "phone": "9000000012",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Anjali Nair",
+      "email": "anjali@gmail.com",
+      "position": "HR",
+      "department": "HR",
+      "phone": "9000000013",
+      "image": "https://randomuser.me/api/portraits/women/13.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Suresh Kumar",
+      "email": "suresh@gmail.com",
+      "position": "Manager",
+      "department": "Operations",
+      "phone": "9000000014",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Lakshmi Devi",
+      "email": "lakshmi@gmail.com",
+      "position": "Finance",
+      "department": "Accounts",
+      "phone": "9000000015",
+      "image": "https://randomuser.me/api/portraits/women/15.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Manoj Das",
+      "email": "manoj@gmail.com",
+      "position": "Backend Dev",
+      "department": "IT",
+      "phone": "9000000016",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Asha Thomas",
+      "email": "asha@gmail.com",
+      "position": "QA",
+      "department": "Testing",
+      "phone": "9000000017",
+      "image": "https://randomuser.me/api/portraits/women/17.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Deepak Nair",
+      "email": "deepak@gmail.com",
+      "position": "Support",
+      "department": "Customer Support",
+      "phone": "9000000018",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Reshma Babu",
+      "email": "reshma@gmail.com",
+      "position": "Marketing",
+      "department": "Marketing",
+      "phone": "9000000019",
+      "image": "https://randomuser.me/api/portraits/women/19.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Vivek Raj",
+      "email": "vivek@gmail.com",
+      "position": "Sales",
+      "department": "Sales",
+      "phone": "9000000020",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "employeeId": 1,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 2,
+      "employeeId": 2,
+      "date": "2026-04-25",
+      "status": "Absent"
+    },
+    {
+      "id": 3,
+      "employeeId": 3,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 4,
+      "employeeId": 4,
+      "date": "2026-04-25",
+      "status": "Leave"
+    },
+    {
+      "id": 5,
+      "employeeId": 5,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 6,
+      "employeeId": 6,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 7,
+      "employeeId": 7,
+      "date": "2026-04-25",
+      "status": "Absent"
+    },
+    {
+      "id": 8,
+      "employeeId": 8,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 9,
+      "employeeId": 9,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 10,
+      "employeeId": 10,
+      "date": "2026-04-25",
+      "status": "Leave"
+    },
+    {
+      "id": 11,
+      "employeeId": 11,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 12,
+      "employeeId": 12,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 13,
+      "employeeId": 13,
+      "date": "2026-04-25",
+      "status": "Absent"
+    },
+    {
+      "id": 14,
+      "employeeId": 14,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 15,
+      "employeeId": 15,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 16,
+      "employeeId": 16,
+      "date": "2026-04-25",
+      "status": "Leave"
+    },
+    {
+      "id": 17,
+      "employeeId": 17,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 18,
+      "employeeId": 18,
+      "date": "2026-04-25",
+      "status": "Absent"
+    },
+    {
+      "id": 19,
+      "employeeId": 19,
+      "date": "2026-04-25",
+      "status": "Present"
+    },
+    {
+      "id": 20,
+      "employeeId": 20,
+      "date": "2026-04-25",
+      "status": "Present"
+    }
+  ],
+
+  "checkins": [
+  { "id": 1, "employeeId": 1, "date": "2026-04-27", "time": "9:40 AM" },
+  { "id": 2, "employeeId": 2, "date": "2026-04-27", "time": "10:05 AM" },
+  { "id": 3, "employeeId": 3, "date": "2026-04-27", "time": "10:20 AM" },
+  { "id": 4, "employeeId": 4, "date": "2026-04-27", "time": "9:55 AM" },
+  { "id": 5, "employeeId": 5, "date": "2026-04-27", "time": "10:08 AM" },
+
+  { "id": 6, "employeeId": 6, "date": "2026-04-27", "time": "9:50 AM" },
+  { "id": 7, "employeeId": 7, "date": "2026-04-27", "time": "10:12 AM" },
+  { "id": 8, "employeeId": 8, "date": "2026-04-27", "time": "9:45 AM" },
+
+  { "id": 9, "employeeId": 9, "date": "2026-04-26", "time": "10:25 AM" },
+  { "id": 10, "employeeId": 10, "date": "2026-04-26", "time": "9:35 AM" }
+]
+}
