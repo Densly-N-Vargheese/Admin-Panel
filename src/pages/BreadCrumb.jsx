@@ -5,7 +5,7 @@ const Breadcrumbs = () => {
   const paths = location.pathname.split("/").filter(Boolean);
 
   return (
-    <nav className="mt-10 mx-10 -mb-5 text-slate-400">
+    <nav className="mt-20 md:mx-10 md:-mb-5 text-slate-400">
       {paths.map((path, index) => {
         const routeTo = `/${paths.slice(0, index + 1).join("/")}`;
         const isLast = index === paths.length - 1;

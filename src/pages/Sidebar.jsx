@@ -91,7 +91,9 @@ const Sidebar = () => {
     const location = useLocation();
     const [open,setOpen] = useState(true);
       const [openMenu, setOpenMenu] = useState(null);
+      const [mobileOpen, setMobileOpen] = useState(false);
     const navigate = useNavigate();
+    const isMobile = window.innerWidth <= 768;
 
     const storedUser = localStorage.getItem("user");
    const user = location.state|| JSON.parse(localStorage.getItem("user"));
@@ -102,6 +104,16 @@ const Sidebar = () => {
   }
 }, [location]);
 
+useEffect(() => {
+  const handleResize = () => {
+    if (window.innerWidth <= 768) {
+      setOpen(false); // or true if you want default open
+    }
+  };
+  handleResize();
+   window.addEventListener("resize", handleResize);
+  return () => window.removeEventListener("resize", handleResize);
+}, []);
 
   return (
     
@@ -113,7 +125,7 @@ const Sidebar = () => {
             <p className={`font-monoton ${open? 'md:block hidden' : 'hidden'} text-xl justify-around text-white`}>TASKET</p>
        
         </div>
-         <MdMenuOpen size={30} onClick={()=>setOpen(!open)} className=' cursor-pointer text-textLight' />
+         <MdMenuOpen size={30} onClick={()=>{if (window.innerWidth > 768) {setOpen(!open)} }}className=' cursor-pointer text-textLight' />
       </div>
       
       

@@ -1,6 +1,6 @@
 import React from 'react'
 import { useState , useEffect } from 'react';
-import {useLocation, useNavigate} from 'react-router-dom';
+import {replace, useLocation, useNavigate} from 'react-router-dom';
 
 import { IoMoonOutline } from "react-icons/io5";
 import { LuSun } from "react-icons/lu";
@@ -50,11 +50,11 @@ const [open, setOpen] = useState(false);
   };
   const handleLogout = () => {
   localStorage.removeItem("userId"); 
-  window.location.href = "/"; 
+  navigate('/',{replace:true}); 
 };
 
   return (
-    <div className=''>
+    <div className=' dark:text-white'>
       <ul className='flex  justify-between absolute right-1 gap-10 m-5 dark:text-white'>
         <li className='h-10 w-10 p-1 hover:border hover:border-white'><button onClick={() => setDarkMode(!darkMode)}>{darkMode ? <LuSun size={30} color='#ffffff'/> : <IoMoonOutline size={30} />}</button></li>
         <li className='h-10 w-10 p-1 hover:border hover:border-white'><button onClick={toggleFullscreen} ><GoScreenFull size={30}/></button></li>
@@ -74,7 +74,7 @@ const [open, setOpen] = useState(false);
               className="w-10 h-10 rounded-full object-cover"
             />
 
-            <div>
+            <div className='md:block hidden'>
               <p className="font-medium">{user?.name || "No user"}</p>
               <p className="text-xs text-gray-500">{user?.email}</p>
             </div>
@@ -93,7 +93,7 @@ const [open, setOpen] = useState(false);
                   alt=""
                   className="w-10 h-10 rounded-full object-cover"
                 />
-                <div>
+                <div >
                   <p className="font-semibold">{user?.name}</p>
                   <p className="text-sm text-gray-500">{user?.email}</p>
                 </div>
@@ -108,7 +108,7 @@ const [open, setOpen] = useState(false);
 
                 <div
                   onClick={handleLogout}
-                  className="flex items-start gap-3 p-3 rounded-xl hover:bg-gray-100 cursor-pointer"
+                  className="flex items-start gap-3 p-3 rounded-xl hover:bg-gray-100 cursor-pointer  dark:hover:text-black"
                 >
                   <IoLogOutOutline className="mt-1 text-red-500" />
                   <div>

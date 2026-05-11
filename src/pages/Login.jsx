@@ -37,7 +37,7 @@ console.log("Matched user:", user);
     if (user) {
       toast.success("Login Successful");
        localStorage.setItem("user", JSON.stringify(user));
-      navigate('/main',{state:{user}});
+      navigate('/main',{replace:true},{state:{user}});
     } else {
       toast("Invalid Email or Password");
     }
